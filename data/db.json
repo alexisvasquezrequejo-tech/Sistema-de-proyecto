@@ -1,0 +1,110 @@
+{
+  "projectInfo": {
+    "causeLabel": "Causa priorizada del proyecto de mejora",
+    "causeTitle": "Baja estrategia de marketing definida",
+    "description": "Sistema para atraer, registrar y dar seguimiento a los interesados en los lotes de Las Gaviotas de Reque, y medir cuántos se convierten en clientes."
+  },
+  "leads": [],
+  "tools": [
+    {
+      "id": "tool-1",
+      "label": "Herramienta 1",
+      "title": "Segmentación de clientes",
+      "description": "Definir a quién se le vende para no gastar en público que no compra.",
+      "items": [
+        "Familias jóvenes de Chiclayo y Reque que buscan su primera vivienda.",
+        "Inversionistas que compran para revender o alquilar.",
+        "Personas que quieren casa de playa cerca de la ciudad."
+      ]
+    },
+    {
+      "id": "tool-2",
+      "label": "Herramienta 2",
+      "title": "Plan de marketing digital",
+      "description": "Calendario semanal de contenidos y anuncios que llevan al formulario de este sistema.",
+      "items": [
+        "Lun: video recorrido del lote (TikTok / Reels).",
+        "Mié: testimonio de cliente o avance de obras.",
+        "Vie: anuncio en Meta Ads con enlace al formulario.",
+        "Sáb: visita guiada gratuita al proyecto."
+      ]
+    },
+    {
+      "id": "tool-3",
+      "label": "Herramienta 3",
+      "title": "Embudo de ventas (CRM)",
+      "description": "Seguimiento de cada lead hasta la compra; mide la tasa de conversión.",
+      "items": [
+        "Nuevo → Contactado (antes de 24 h).",
+        "Contactado → Visita al lote.",
+        "Visita → Separó → Compró."
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "id": "portada",
+      "src": "/assets/aistudio/WhatsApp_Image_2026-11-17_at_9.07.25_AM__1__a3a15252.jpeg",
+      "alt": "Portada de ingreso naranja con el letrero Las Gaviotas de Reque",
+      "captionTitle": "Portada de ingreso",
+      "captionDetail": "Entrada principal del proyecto"
+    },
+    {
+      "id": "lotes",
+      "src": "/assets/aistudio/WhatsApp_Image_2026-11-18_at_11.09.08_AM_113aa36c.jpeg",
+      "alt": "Terreno con lotes delimitados, calles afirmadas y postes de luz",
+      "captionTitle": "Lotes delimitados",
+      "captionDetail": "Calles trazadas y postes de luz"
+    }
+  ],
+  "stagePlaybooks": [
+    {
+      "stage": "Nuevo",
+      "maxWaitLabel": "Máximo 24 horas (ideal < 30 min)",
+      "diagnosis": "El interesado dejó sus datos desde el anuncio o formulario web, pero aún no recibe atención rápida y puede enfriarse o cotizar con otra opción.",
+      "actions": [
+        "Escribir por WhatsApp de inmediato con el saludo de bienvenida, ubicación en Reque y fotos del proyecto.",
+        "Llamar en menos de 2 horas (máximo 24 h) para confirmar si busca vivienda, inversión o casa de playa.",
+        "Enviar una simulación referencial de cuotas (desde S/ 542 al mes con inicial de S/ 1,500) para generar interés concreto."
+      ],
+      "targetNextStage": "Pasar a Contactado y proponer visita al terreno",
+      "whatsappTemplate": "Hola [Nombre], te saluda un asesor de CONISER Casa Grande. Recibimos tu consulta por los lotes en Las Gaviotas de Reque (desde S/ 21,000, inicial S/ 1,500 y hasta 36 cuotas sin intereses). ¿Te gustaría que te envíe la ubicación y opciones de horario para una visita?"
+    },
+    {
+      "stage": "Contactado",
+      "maxWaitLabel": "2 a 4 días sin confirmar visita",
+      "diagnosis": "El lead ya conversó con el asesor, pero duda en acudir al proyecto por falta de tiempo, distancia desde Chiclayo o dudas sobre servicios y títulos.",
+      "actions": [
+        "Invitar directamente a la visita guiada gratuita del sábado con punto de encuentro coordinado.",
+        "Enviar un video corto (30 seg) mostrando la portada de ingreso, calles afirmadas, hitos blancos y postes de luz.",
+        "Resolver objeciones clave por mensaje: lote de 90 m², título de propiedad, agua, luz y financiamiento directo sin intereses."
+      ],
+      "targetNextStage": "Confirmar fecha y hora de Visita al lote",
+      "whatsappTemplate": "Hola [Nombre], este sábado tenemos visitas guiadas gratuitas en Las Gaviotas de Reque para que conozcas los lotes delimitados de 90 m² y las vías de acceso. ¿Te reservo un cupo en la mañana o en la tarde?"
+    },
+    {
+      "stage": "Visita",
+      "maxWaitLabel": "3 a 7 días después de visitar el proyecto",
+      "diagnosis": "Ya conoció el terreno presencialmente, pero posterga la decisión (\"lo voy a consultar en casa\" o \"estoy reuniendo la cuota inicial\").",
+      "actions": [
+        "Hacer seguimiento el mismo día enviando el croquis o foto del lote exacto que le gustó durante el recorrido.",
+        "Ofrecer una reserva temporal de 48 horas para asegurar la ubicación elegida antes de que otro cliente la tome.",
+        "Reajustar el plan de pagos con el simulador (ampliar hasta 36 cuotas o calcular con inicial desde S/ 1,500)."
+      ],
+      "targetNextStage": "Cerrar la reserva para pasar a Separó",
+      "whatsappTemplate": "Hola [Nombre], qué gusto recibirte en Las Gaviotas de Reque. Te comparto el detalle del lote que vimos y una opción de pago en 36 cuotas sin intereses. Si deseas asegurar esa ubicación por 48 horas, podemos coordinar la separación hoy mismo."
+    },
+    {
+      "stage": "Separó",
+      "maxWaitLabel": "5 a 10 días desde la separación",
+      "diagnosis": "Ya separó su lote, pero demora en completar la cuota inicial o en presentar sus documentos para firmar el contrato de compra.",
+      "actions": [
+        "Enviar recordatorio cordial 48 horas antes del vencimiento de la reserva con el resumen del saldo a completar.",
+        "Facilitar una lista simple de requisitos (DNI vigente y voucher) y agendar cita rápida en oficina o firma coordinada.",
+        "Si presenta dificultad con la inicial completa, evaluar fraccionar el saldo de la inicial en 2 partes dentro del mes."
+      ],
+      "targetNextStage": "Concretar firma y pago para cerrar en Compró",
+      "whatsappTemplate": "Hola [Nombre], te escribimos de CONISER Casa Grande para recordarte que tu lote separado en Las Gaviotas de Reque sigue reservado a tu nombre. ¿Coordinamos esta semana la entrega de tu DNI y firma para cerrar tu compra?"
+    }
+  ]
+}
